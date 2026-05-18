@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-CN" style="overflow: hidden; height: 100%;">
+  <head>
+    <meta charset="UTF-8" />
+    <style>html,body{background:#1e2028;margin:0;padding:0;width:100%;height:100%;overflow:hidden}</style>
+    <link rel="stylesheet" href="styles.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>电量监控</title>
+    <script type="module" src="/main.js" defer></script>
+  </head>
+  <body oncontextmenu="return false">
+    <script>document.oncontextmenu=function(){return false};window.addEventListener('contextmenu',function(e){e.preventDefault();e.stopPropagation()},true);</script>
+    <div id="app" data-tauri-drag-region>
+      <div id="status-bar" data-tauri-drag-region></div>
+      <div id="stats-panel" class="hidden" data-tauri-drag-region></div>
+      <div id="device-grid" data-tauri-drag-region>
+        <div class="loading" data-tauri-drag-region>正在读取...</div>
+      </div>
+    </div>
+
+  </body>
+</html>
